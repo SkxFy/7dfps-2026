@@ -1,0 +1,70 @@
+# === Build Directories ===
+build/
+bin/
+obj/
+out/
+*cmake-build-*/
+
+# === CMake Generated Files ===
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+CMakeUserPresets.json
+_deps/
+*-prefix/
+
+# === Compiled Object & Library Files ===
+*.o
+*.obj
+*.ko
+*.elf
+*.gch
+*.pch
+*.lib
+*.a
+*.la
+*.lo
+*.dll
+*.so
+*.so.*
+*.dylib
+*.exe
+*.out
+*.app
+
+# === Debug & Linker Files ===
+*.ilk
+*.map
+*.exp
+*.su
+*.idb
+*.pdb
+*.dwo
+*.dSYM/
+
+# === OS & Editor Files ===
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Linux
+*~
+*.swp
+*.swo
+
+# IDEs (VS Code, JetBrains, Visual Studio)
+.vscode/
+*.code-workspace
+.idea/
+*.sln
+*.suo
+*.user
